@@ -1,0 +1,63 @@
+<!-- Исходник обложки. Отрисовка: rsvg-convert -w 2400 -h 570 hero.svg -o hero.png (рядом должен лежать mascot-wave.png) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1600" height="380" viewBox="0 0 1600 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1220"/>
+      <stop offset="0.55" stop-color="#0C1626"/>
+      <stop offset="1" stop-color="#101B2E"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9CC9FF"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF9F1C"/>
+      <stop offset="1" stop-color="#1D7BEA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1D7BEA" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1D7BEA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowO" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF9F1C" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FF9F1C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadeGrid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.10"/>
+      <stop offset="0.7" stop-color="#fff" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="url(#fadeGrid)" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round">
+      <rect x="0" y="0" width="1600" height="380" rx="30"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1600" height="380" fill="url(#bg)"/>
+    <rect width="1600" height="380" fill="url(#grid)"/>
+    <circle cx="1240" cy="100" r="330" fill="url(#glowB)"/>
+    <circle cx="150" cy="390" r="300" fill="url(#glowO)"/>
+
+    <image xlink:href="mascot-wave.png" x="1150" y="66" width="300" height="218"/>
+
+    <text x="76" y="112" font-family="JetBrainsMono NFM" font-size="16" font-weight="700"
+          letter-spacing="5.5" fill="#FF9F1C">PYTHON · KOTLIN · АВТОМАТИЗАЦИЯ</text>
+
+    <text x="70" y="222" font-family="Fira Sans" font-size="112" font-weight="800"
+          letter-spacing="-2" fill="url(#name)">Gloovey</text>
+
+    <rect x="76" y="250" width="150" height="3" rx="1.5" fill="url(#rule)"/>
+
+    <text x="76" y="300" font-family="Fira Sans" font-size="27" font-weight="400" fill="#A7BAD4"
+      >Делаю продукты целиком <tspan fill="#4A5E7A">—</tspan> от API до пикселя</text>
+    <text x="76" y="338" font-family="Fira Sans" font-size="27" font-weight="400" fill="#5E7593">и ломаю Hyprland, чтобы починить обратно.</text>
+
+    <text x="1524" y="340" text-anchor="end" font-family="JetBrainsMono NFM" font-size="15"
+          font-weight="500" letter-spacing="1.2" fill="#3E5470">github.com/GlooveyOff</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1598.5" height="378.5" rx="29.5" fill="none" stroke="#1E2E48" stroke-width="1.5"/>
+</svg>
