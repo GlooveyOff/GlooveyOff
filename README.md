@@ -29,12 +29,11 @@
 
 ## Open source
 
-<a href="https://github.com/GlooveyOff/HyPaper">
-<img src="https://img.shields.io/badge/GlooveyOff%2FHyPaper-менеджер%20анимированных%20обоев%20для%20Hyprland-1D7BEA?style=for-the-badge&logo=wayland&logoColor=white" alt="HyPaper" />
-</a>
+**[HyPaper](https://github.com/GlooveyOff/HyPaper)** — библиотека видеообоев, загрузка с
+YouTube в 720p–4K, плейлисты и расписание ротации поверх `mpvpaper`. Бэкенд на Python,
+интерфейс на `pywebview` и честном HTML/CSS/JS.
 
-Библиотека видеообоев, загрузка с YouTube в 720p–4K, плейлисты и расписание ротации
-поверх `mpvpaper`. Python + Qt, лицензия MIT.
+<img src="https://img.shields.io/badge/Python-16243A?style=flat-square&logo=python&logoColor=FF9F1C" alt="Python" /> <img src="https://img.shields.io/badge/pywebview-16243A?style=flat-square&logoColor=FF9F1C" alt="pywebview" /> <img src="https://img.shields.io/badge/Hyprland-16243A?style=flat-square&logo=wayland&logoColor=FF9F1C" alt="Hyprland" /> <img src="https://img.shields.io/badge/MIT-16243A?style=flat-square&logo=opensourceinitiative&logoColor=FF9F1C" alt="MIT" />
 
 ## Избранные проекты
 
@@ -48,25 +47,20 @@
 
 ## Стек
 
-**Языки** — Python · Kotlin · JavaScript · SQL
+**Языки**<br>
+<img src="https://img.shields.io/badge/Python-16243A?style=flat-square&logo=python&logoColor=FF9F1C" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-16243A?style=flat-square&logo=kotlin&logoColor=FF9F1C" alt="Kotlin" /> <img src="https://img.shields.io/badge/JavaScript-16243A?style=flat-square&logo=javascript&logoColor=FF9F1C" alt="JavaScript" />
 
-<img src="https://img.shields.io/badge/Python-1D7BEA?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-FF9F1C?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/PostgreSQL-3E6FA8?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+**Бэкенд**<br>
+<img src="https://img.shields.io/badge/FastAPI-16243A?style=flat-square&logo=fastapi&logoColor=FF9F1C" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-16243A?style=flat-square&logo=sqlalchemy&logoColor=FF9F1C" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/PostgreSQL-16243A?style=flat-square&logo=postgresql&logoColor=FF9F1C" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Node.js-16243A?style=flat-square&logo=nodedotjs&logoColor=FF9F1C" alt="Node.js" /> <img src="https://img.shields.io/badge/Alembic-16243A?style=flat-square&logoColor=FF9F1C" alt="Alembic" />
 
-**Бэкенд и данные** — FastAPI · SQLAlchemy 2 · Node.js · Alembic · Pydantic
+**Мобильная разработка**<br>
+<img src="https://img.shields.io/badge/Android-16243A?style=flat-square&logo=android&logoColor=FF9F1C" alt="Android" /> <img src="https://img.shields.io/badge/Jetpack%20Compose-16243A?style=flat-square&logo=jetpackcompose&logoColor=FF9F1C" alt="Jetpack Compose" />
 
-<img src="https://img.shields.io/badge/FastAPI-0E9A8C?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-C74634?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/Node.js-3C873A?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+**Тестирование**<br>
+<img src="https://img.shields.io/badge/pytest-16243A?style=flat-square&logo=pytest&logoColor=FF9F1C" alt="pytest" /> <img src="https://img.shields.io/badge/Selenium-16243A?style=flat-square&logo=selenium&logoColor=FF9F1C" alt="Selenium" /> <img src="https://img.shields.io/badge/Allure-16243A?style=flat-square&logoColor=FF9F1C" alt="Allure" /> <img src="https://img.shields.io/badge/Pydantic-16243A?style=flat-square&logo=pydantic&logoColor=FF9F1C" alt="Pydantic" />
 
-**Мобильная разработка** — Android · Jetpack Compose · Material 3
-
-<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Compose" /> <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Android" />
-
-**Тестирование** — pytest · Selenium · Page Object · Allure · Pydantic
-
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" /> <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
-
-**Среда** — CachyOS · Hyprland · Wayland · git-lfs
-
-<img src="https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=wayland&logoColor=black" alt="Hyprland" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+**Среда**<br>
+<img src="https://img.shields.io/badge/Linux-16243A?style=flat-square&logo=linux&logoColor=FF9F1C" alt="Linux" /> <img src="https://img.shields.io/badge/Hyprland-16243A?style=flat-square&logo=wayland&logoColor=FF9F1C" alt="Hyprland" /> <img src="https://img.shields.io/badge/Git-16243A?style=flat-square&logo=git&logoColor=FF9F1C" alt="Git" />
 
 <div align="center">
 
